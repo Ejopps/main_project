@@ -10,5 +10,7 @@ venv
 .vscode
 .idea
 
+
+
 # Data files (if large)
-#.csv
+.csv
